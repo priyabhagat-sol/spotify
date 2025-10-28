@@ -1,0 +1,257 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #1f1f3b;
+      }
+
+      .navbar-center {
+        width: 100%;
+        margin: 0;
+      }
+
+      .navbar-center input {
+        width: 100%;
+
+      }
+    
+
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: #1f1f3b;
+      color: #ffffff;
+      padding: 12px 24px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      position: fixed;
+      top: 0;
+      width: 100%;
+
+    }
+
+    
+    .navbar-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+    }
+
+    .navbar-left i {
+      font-size: 26px;
+      color: #00bcd4;
+    }
+
+    .navbar-left h1 {
+      font-size: 22px;
+      font-weight: 600;
+      color: #ffffff;
+    }
+
+  
+    .navbar1 {
+      flex: 1;
+      margin: 0 30px;
+      color: #1f1f3b;
+      height: 50px;
+      width: 20%;
+    }
+
+    .navbar1 input {
+      width: 50%;
+      padding: 8px 16px;
+      border: none;
+      border-radius: 20px;
+      background-color: white;
+      font-size: 15px;
+      outline: none;
+    }
+    
+
+    /* Right Section */
+    .navbar-right {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      cursor: pointer;
+    }
+
+    .navbar-right i {
+      font-size: 20px;
+      color: #00bcd4;
+      cursor: pointer;
+      transition: color 0.3s ease;
+    }
+
+    .navbar-right i:hover {
+      color: #ffffff;
+    }
+
+    .navbar-right img {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 2px solid #00bcd4;
+      object-fit: cover;
+      cursor: pointer;
+    }
+    @media screen and (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+
+      .navbar-center {
+        width: 100%;
+        margin: 0;
+      }
+
+      .navbar-center input {
+        width: 100%;
+
+      }
+    }
+   
+.section1{
+  
+  display: flex;
+  gap: 20px;
+  justify-content: left;
+  align-items: start;
+  margin: 40px 40px 40px 40px;
+  border-radius: 10px;
+  width: 100%;
+  
+  overflow-y: auto;
+  height: 100vh;
+}
+.div1{
+  
+  width: 70%;
+  
+}
+.div1 img{
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;  
+}
+.div1 img:hover{
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+  
+}
+h3{
+  font-size: 22px;
+      font-weight: 600;
+      color:#00bcd4;
+}
+.div2,.div3{
+  display: flex;
+  gap: 10%;
+
+
+}
+h5{
+  margin-top: 50px;
+
+  text-align: left;
+  /* font-size: 22px; */
+      font-weight: 600;
+      color: #ffffff;
+    
+      
+}
+.div4 img{
+  width: 150px;           
+  height: 150px;          
+  border-radius: 50%;
+  margin-top: 20px; 
+  float: left;
+  
+}
+
+#head1{
+  float: left;
+  padding: 50px;
+  color: wheat;
+  padding-top: 10px;
+}
+
+.div5 img{
+  border-radius: 20px;
+}
+.div6 img{
+  border-radius: 20px;
+  height:200px;
+  width: 300px;
+}
+.div7 img{
+  border-radius: 10px;
+  /* height:200px;
+  width: 300px; */
+}
+.div8 img{
+  border-radius: 10px;
+  /* height:300px;
+  width: 300px; */
+}
+.sidebar{
+  /* background-color: #2c2c4e; */
+  border-radius: 10px;
+  padding: 20px;
+  color: white;
+  position: fixed; 
+  height: 100%;
+  position: fixed;
+  right: 0;
+  overflow-y: auto;
+  width: 350px;
+  
+}
+.sidebar h2{
+  font-family: Arial, Helvetica, sans-serif;
+  margin-bottom: 20px;
+  cursor: pointer;
+  color:black;
+  
+  
+}
+
+.list{
+  margin: 20px 40px 40px 40px;
+  border-radius: 10px;
+
+}
+h6{
+  float: right;
+  color: white;
+  margin-left: 5px;
+  margin-top: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  cursor: pointer;
+  
+  
+}
+img{
+  padding: 5px;
+  cursor: pointer;
+  
+}
+i{
+  color:white;
+  cursor: pointer;
+  float: right;
+  padding-left: 80px;
+
+
+}
+i:hover{
+  color:red;
+  transition: color 0.3s ease;
+}
